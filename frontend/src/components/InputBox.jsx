@@ -20,7 +20,7 @@ const InputBox = () => {
 
       const inputArray = input.split(",");
 
-      const res = await fetch("http://localhost:5000/bfhl", {
+      const res = await fetch("https://bfhl-backend-qqhk.onrender.com/bfhl", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
